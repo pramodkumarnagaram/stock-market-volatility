@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nifty Volatility Research Lab</title>
+  </head>
+  <body>
+    <div id="root"><p style="color:#e8eefc;padding:2rem;font-family:system-ui">Starting dashboard…</p></div>
+    <script>
+      window.addEventListener('error', function (event) {
+        document.getElementById('root').innerHTML = '<pre style="white-space:pre-wrap;color:#ffb4b4;padding:2rem;font-family:system-ui">Dashboard startup error:\n' + event.message + '</pre>';
+      });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
