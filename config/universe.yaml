@@ -1,0 +1,51 @@
+selection:
+  max_per_category:
+    nifty50: 5
+    banknifty: 3
+    niftyit: 4
+  refresh_frequency: monthly
+  ranking:
+    - index_weight
+    - average_turnover
+    - spread_quality
+    - intraday_volatility
+  deduplicate: true
+
+categories:
+  nifty50:
+    source: nse_or_provider_index_constituents
+    seed_symbols:
+      - HDFCBANK
+      - ICICIBANK
+      - RELIANCE
+      - INFY
+      - TCS
+  banknifty:
+    source: nse_or_provider_index_constituents
+    seed_symbols:
+      - HDFCBANK
+      - ICICIBANK
+      - SBIN
+  niftyit:
+    source: nse_or_provider_index_constituents
+    seed_symbols:
+      - TCS
+      - INFY
+      - HCLTECH
+
+mandatory_symbols:
+  - SBIN
+  - ICICIBANK
+  - HDFCBANK
+  - RELIANCE
+  - INFY
+  - TCS
+  - HCLTECH
+
+risk:
+  default_target_pct: 1.0
+  stretch_target_pct: 2.0
+  trail_after_gain_pct: 1.0
+  max_initial_stop_pct: 0.7
+  min_confidence: 0.62
+  max_alerts_per_day: 6

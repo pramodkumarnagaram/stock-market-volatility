@@ -1,0 +1,13 @@
+# Upstox APIs require instrument_key values, not plain NSE symbols.
+# Verify these values in the Upstox instrument master before live use.
+# Common NSE equity instrument_key format:
+# SYMBOL: "NSE_EQ|ISIN"
+
+symbols:
+  HDFCBANK: "NSE_EQ|INE040A01034"
+  ICICIBANK: "NSE_EQ|INE090A01021"
+  RELIANCE: "NSE_EQ|INE002A01018"
+  INFY: "NSE_EQ|INE009A01021"
+  TCS: "NSE_EQ|INE467B01029"
+  SBIN: "NSE_EQ|INE062A01020"
+  HCLTECH: "NSE_EQ|INE860A01027"
