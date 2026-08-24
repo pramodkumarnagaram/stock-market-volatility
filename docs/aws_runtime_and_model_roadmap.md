@@ -286,9 +286,9 @@ Daily OHLC history:
 
 ```text
 Source: Upstox daily historical candles
-Symbols: HCLTECH, HDFCBANK, ICICIBANK, INFY, RELIANCE, SBIN, TCS
-Date range loaded locally: 2020-01-01 to 2026-08-21
-Rows: 11,550
+Symbols: HDFCBANK, RELIANCE, ICICIBANK, INFY, BHARTIARTL, LT, ITC, TCS, AXISBANK, KOTAKBANK, SBIN, M&M, HINDUNILVR, BAJFINANCE, SUNPHARMA, MARUTI, NTPC, HCLTECH, ULTRACEMCO, POWERGRID
+Date range loaded locally: 2020-01-01 onward, regenerated whenever the configured universe changes
+Rows: depends on latest collection date and configured symbol count
 S3 key: curated/daily_ohlc/daily_ohlc.csv
 ```
 

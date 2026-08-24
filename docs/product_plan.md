@@ -2,7 +2,7 @@
 
 ## Objective
 
-Build an AI-assisted paper-trading system that focuses on a tight NSE universe: top 5 from NIFTY 50, top 3 from NIFTY Bank, the configured NIFTY IT basket, plus mandatory symbols SBIN, ICICIBANK, HDFCBANK, RELIANCE, INFY, TCS, and HCLTECH. The system should identify a probable intraday low zone, send a timely alert, and track whether a 1% to 2% intraday target was practical after entry.
+Build an AI-assisted paper-trading system that focuses on a tight NSE universe: 20 configured liquid NIFTY 50-style stocks, top configured stocks from NIFTY Bank, the configured NIFTY IT basket, plus mandatory symbols including SBIN, ICICIBANK, HDFCBANK, RELIANCE, INFY, TCS, and HCLTECH. The system should identify a probable intraday low zone, send a timely alert, and track whether a 1% to 2% intraday target was practical after entry.
 
 ## Important Product Principle
 
@@ -14,7 +14,7 @@ Use a monthly refresh job:
 
 - Pull official index constituents and weights where available.
 - Rank by index weight, liquidity, spread, and intraday volatility.
-- Keep top 5 from NIFTY 50, top 3 from NIFTY Bank, and top 4 from NIFTY IT.
+- Keep 20 configured liquid NIFTY 50-style stocks, top 3 from NIFTY Bank, and top 4 from NIFTY IT.
 - Always include SBIN, ICICIBANK, HDFCBANK, RELIANCE, INFY, TCS, and HCLTECH even if ranking changes.
 - De-duplicate symbols across categories.
 - Exclude stocks with abnormal events, illiquidity, circuit risk, or unreliable data.

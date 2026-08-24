@@ -1,6 +1,6 @@
 selection:
   max_per_category:
-    nifty50: 5
+    nifty50: 20
     banknifty: 3
     niftyit: 4
   refresh_frequency: monthly
@@ -16,10 +16,25 @@ categories:
     source: nse_or_provider_index_constituents
     seed_symbols:
       - HDFCBANK
-      - ICICIBANK
       - RELIANCE
+      - ICICIBANK
       - INFY
+      - BHARTIARTL
+      - LT
+      - ITC
       - TCS
+      - AXISBANK
+      - KOTAKBANK
+      - SBIN
+      - M&M
+      - HINDUNILVR
+      - BAJFINANCE
+      - SUNPHARMA
+      - MARUTI
+      - NTPC
+      - HCLTECH
+      - ULTRACEMCO
+      - POWERGRID
   banknifty:
     source: nse_or_provider_index_constituents
     seed_symbols:
@@ -41,6 +56,19 @@ mandatory_symbols:
   - INFY
   - TCS
   - HCLTECH
+  - BHARTIARTL
+  - LT
+  - ITC
+  - AXISBANK
+  - KOTAKBANK
+  - M&M
+  - HINDUNILVR
+  - BAJFINANCE
+  - SUNPHARMA
+  - MARUTI
+  - NTPC
+  - ULTRACEMCO
+  - POWERGRID
 
 risk:
   default_target_pct: 1.0

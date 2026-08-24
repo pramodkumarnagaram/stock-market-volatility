@@ -2,10 +2,10 @@
 
 MVP workspace for an alert-first trading research product focused on a small NSE universe:
 
-- Top 5 stocks from NIFTY 50
+- 20 configured liquid NIFTY 50-style stocks
 - Top 3 stocks from NIFTY Bank
 - Top 3 configured stocks from NIFTY IT for now
-- Mandatory symbols: SBIN, ICICIBANK, HDFCBANK, RELIANCE, INFY, TCS, HCLTECH
+- Mandatory symbols include SBIN, ICICIBANK, HDFCBANK, RELIANCE, INFY, TCS, HCLTECH, and other configured NIFTY names
 
 The first goal is not automated trading. It is to learn daily from manual paper/practice trades:
 
